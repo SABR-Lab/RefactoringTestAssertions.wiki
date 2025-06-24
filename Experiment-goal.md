@@ -3,6 +3,10 @@
 1. Generate a dataset of test refactorings and execution traces of assertions. 
 2. Using dataset we can structure a Retrieval-Augmented Generation (RAG) system that’s both behavior-sensitive and history-informed. 
 
+### **To read**
+- https://medium.com/@tushar.ganguli/part-i-end-to-end-rag-building-b87b958ef822
+- https://huggingface.co/blog/Kseniase/mcp#why-is-mcp-making-waves-now-and-not-last-november
+
 ### 1. **Index the Dataset: Split and Structure Chunks**
 
 **Chunk types to index:**
