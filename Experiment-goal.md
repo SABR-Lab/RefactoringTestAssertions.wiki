@@ -4,9 +4,11 @@
 2. Using dataset we can structure a Retrieval-Augmented Generation (RAG) system that’s both behavior-sensitive and history-informed. 
 
 ### **To read**
-- https://medium.com/@tushar.ganguli/part-i-end-to-end-rag-building-b87b958ef822
-- https://huggingface.co/blog/Kseniase/mcp#why-is-mcp-making-waves-now-and-not-last-november
-- https://docs.trychroma.com/docs/overview/getting-started
+- To read - https://medium.com/@tushar.ganguli/part-i-end-to-end-rag-building-b87b958ef822
+- To read - https://huggingface.co/blog/Kseniase/mcp#why-is-mcp-making-waves-now-and-not-last-november
+- For putting your assertion into the database (https://docs.trychroma.com/docs/overview/getting-started)
+- For converting query (prompt) into vector (https://huggingface.co/mistralai/Mistral-7B-v0.1)
+- check the code for RAG - https://colab.research.google.com/drive/1jzFVlHmY7N0RpRh18VbgvC1VhqpTxLJ0?usp=sharing
 
 ### 1. **Index the Dataset: Split and Structure Chunks**
 
