@@ -6,6 +6,7 @@
 ### **To read**
 - https://medium.com/@tushar.ganguli/part-i-end-to-end-rag-building-b87b958ef822
 - https://huggingface.co/blog/Kseniase/mcp#why-is-mcp-making-waves-now-and-not-last-november
+- https://docs.trychroma.com/docs/overview/getting-started
 
 ### 1. **Index the Dataset: Split and Structure Chunks**
 
