@@ -43,7 +43,7 @@ Retrieve test assertion examples where a *similar code region* underwent a *simi
 
 ---
 
-### ✍️ 4. **Prompt the Generator with Rich Context**
+### 4. **Prompt the Generator with Rich Context**
 
 Use a template like:
 
